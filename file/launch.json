@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "MindForge AI",
+      "runtimeExecutable": "streamlit",
+      "runtimeArgs": ["run", "app.py", "--server.port", "8501", "--browser.gatherUsageStats", "false"],
+      "port": 8501
+    }
+  ]
+}
